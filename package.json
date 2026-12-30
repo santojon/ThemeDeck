@@ -27,6 +27,7 @@
   },
   "homepage": "https://github.com/BrenticusMaximus/ThemeDeck#readme",
   "devDependencies": {
+    "@deck-shelves/api": "^5.0.0",
     "@decky/rollup": "^1.0.1",
     "@decky/ui": "^4.7.2",
     "@types/react": "18.3.3",
